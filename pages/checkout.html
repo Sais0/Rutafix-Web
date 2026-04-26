@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasarela de Pago - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="page-background">
+
+    <header>
+        <nav>
+            <div class="nav-izquierda">
+                <a href="../index.html" class="logo"><img src="../assets/Img/Logo.png" alt="Logo RutaFix"></a>
+                <ul id="nav-menu">
+                    <li><a href="tienda.html" class="text-orange font-bold">Tienda Virtual</a></li>
+                    <li><a href="asistencia.html">Asistencia 24/7</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-derecha">
+                <button class="icon-button" onclick="window.location.href='perfil.html'" title="Ir a mi perfil"><img src="../assets/Img/user.png" alt="Mi Perfil"></button>
+                <button id="hamburger-btn" class="icon-button mobile-only"><img src="../assets/Img/menu.png" alt="Menú"></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <h1 class="text-center text-primary mt-1 mb-2">Finalizar Compra</h1>
+        
+        <div class="perfil-container">
+            
+            <section class="perfil-content">
+                
+                <div class="carta mb-1-5">
+                    <h2 class="mb-1">1. Dirección de Envío</h2>
+                    <form>
+                        <div class="form-grid">
+                            <div>
+                                <label class="font-bold">Nombre de quien recibe</label>
+                                <input type="text" class="input-field" placeholder="Ej. Víctor Moya" required>
+                            </div>
+                            <div>
+                                <label class="font-bold">Teléfono de contacto</label>
+                                <input type="tel" class="input-field" placeholder="Tu número" required>
+                            </div>
+                        </div>
+                        <div class="mb-1">
+                            <label class="font-bold">Dirección de entrega</label>
+                            <input type="text" class="input-field mb-0-5" placeholder="Ej. Calle 123 # 45 - 67" required>
+                        </div>
+                        <div class="form-grid">
+                            <div>
+                                <label class="font-bold">Ciudad</label>
+                                <input type="text" class="input-field" placeholder="Ej. Bogotá" required>
+                            </div>
+                            <div>
+                                <label class="font-bold">Detalles adicionales</label>
+                                <input type="text" class="input-field" placeholder="Apto, Torre, Barrio...">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="carta">
+                    <h2 class="mb-1">2. Método de Pago</h2>
+                    <form>
+                        <div class="mb-1">
+                            <label class="font-bold">Nombre en la Tarjeta</label>
+                            <input type="text" class="input-field" placeholder="Nombre como aparece en la tarjeta" required>
+                        </div>
+                        <div class="mb-1">
+                            <label class="font-bold">Número de Tarjeta</label>
+                            <input type="text" class="input-field" placeholder="0000 0000 0000 0000" maxlength="16" required>
+                        </div>
+                        <div class="form-grid">
+                            <div>
+                                <label class="font-bold">Fecha de Vencimiento</label>
+                                <input type="text" class="input-field" placeholder="MM/AA" maxlength="5" required>
+                            </div>
+                            <div>
+                                <label class="font-bold">Código CVV</label>
+                                <input type="password" class="input-field" placeholder="123" maxlength="3" required>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <aside class="perfil-sidebar carta" style="height: fit-content;">
+                <h2 class="mb-1-5 text-center">Resumen de tu pedido</h2>
+                
+                <div class="flex-between mb-0-5">
+                    <p class="text-small text-muted">1x Batería Mac 42 DHP</p>
+                    <p class="text-small">$320.000</p>
+                </div>
+                <div class="flex-between mb-1">
+                    <p class="text-small text-muted">2x Aceite Motor 10W-40</p>
+                    <p class="text-small">$220.000</p>
+                </div>
+                <hr class="mb-1">
+
+                <div class="flex-between mb-0-5"><p>Subtotal:</p><p class="font-bold">$540.000</p></div>
+                <div class="flex-between mb-1"><p>Envío:</p><p class="font-bold">$15.000</p></div>
+                <hr class="mb-1">
+                <div class="flex-between mb-1-5">
+                    <h3 class="m-0">Total a Pagar:</h3>
+                    <h3 class="text-orange m-0">$555.000 COP</h3>
+                </div>
+                
+                <button class="btn btn-orange mb-1" id="btn-confirmar-compra" type="button">Confirmar Compra</button>
+                <button class="btn btn-dark" onclick="window.location.href='carrito.html'">Volver al Carrito</button>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Número: 3225892184</li>
+                    <li>RutaFixcontacto@rutafix.com</li>
+                    <li>Av Carrera 68 No. 68 B – 45 Bogotá, Colombia</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="tienda.html">Tienda Virtual</a></li>
+                    <li><a href="asistencia.html">Grúas y Asistencia</a></li>
+                    <li><a href="comunidad.html">Foro / Blog</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Síguenos</h3>
+                <p>Facebook Twitter Instagram</p>
+                <h3 class="mt-1">Horarios de atención:</h3>
+                <p>Lunes a Viernes: 7:00 AM – 10:00 PM</p>
+                <p>Sábados y Domingos: 8:00 AM – 8:00 PM</p>
+            </div>
+        </div>
+        <div class="copyright"><p>© 2024 RutaFix. Todos los derechos reservados.</p></div>
+    </footer>
+    
+    <div id="modal-pago-exitoso" class="modal-overlay hidden">
+        <div class="form-container" style="max-width: 400px;">
+            <h2 class="text-primary mb-1">¡Pago Exitoso! ✅</h2>
+            <p>Tu pedido ha sido procesado. Te enviaremos los detalles y el número de guía a tu correo electrónico.</p>
+            <button class="btn btn-orange" onclick="window.location.href='tienda.html'">Volver a la Tienda</button>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

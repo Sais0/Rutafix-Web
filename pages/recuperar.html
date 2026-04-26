@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="form-page-background">
+    <div class="form-page-container form-page-container-sm">
+        <div class="form-container">
+             <a href="../index.html" class="form-back-link">← Volver al Inicio</a>
+             <img src="../assets/Img/Logo.png" alt="Logo RutaFix" class="form-logo">
+             <h2>Recuperar Contraseña</h2>
+             <p>Ingresa tu correo electrónico y te enviaremos un enlace para restablecer tu contraseña.</p>
+             <form onsubmit="event.preventDefault(); alert('Si el correo existe, hemos enviado un enlace. (Simulación)'); window.location.href='nueva-contrasena.html';">
+                <div class="mb-1-5">
+                    <label for="email-recuperar">Email *</label>
+                    <input type="email" id="email-recuperar" class="input-field m-0" placeholder="tu@email.com" required>
+                </div>
+                <button type="submit" class="btn btn-dark">Enviar enlace de recuperación</button>
+             </form>
+             <p class="form-footer-link">¿Recordaste tu contraseña? <a href="#" id="go-to-login-recuperar">Inicia sesión aquí</a></p>
+        </div>
+    </div>
+    <script>
+        document.getElementById('go-to-login-recuperar').addEventListener('click', function(e) {
+            e.preventDefault();
+            localStorage.setItem('openLoginModal', 'true');
+            window.location.href = '../index.html';
+        });
+    </script>
+</body>
+</html>

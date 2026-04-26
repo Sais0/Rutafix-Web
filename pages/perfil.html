@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="page-background">
+    <header>
+        <nav>
+            <div class="nav-izquierda">
+                <a href="../index.html" class="logo"><img src="../assets/Img/Logo.png" alt="Logo RutaFix"></a>
+                <ul id="nav-menu">
+                    <li><a href="tienda.html">Tienda Virtual</a></li>
+                    <li><a href="asistencia.html">Asistencia 24/7</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-derecha">
+                <button class="icon-button" onclick="window.location.href='perfil.html'"><img src="../assets/Img/user.png" alt="Mi Perfil"></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container perfil-container">
+        <aside class="perfil-sidebar carta">
+            <img src="../assets/Img/user.png" alt="Foto de perfil" class="perfil-img">
+            <h3 class="text-center">Víctor Moya</h3>
+            <p class="text-center text-muted mb-1">Conductor</p>
+            
+            <ul class="perfil-menu">
+                <li><a href="#" class="tab-link text-orange font-bold" data-target="tab-dashboard">Inicio / Dashboard</a></li>
+                <li><a href="#" class="tab-link" style="color: var(--text-dark);" data-target="tab-vehiculos">Mis Vehículos</a></li>
+                <li><a href="#" class="tab-link" style="color: var(--text-dark);" data-target="tab-historial">Historial de Servicios</a></li>
+                <li><a href="../index.html" class="text-danger">Cerrar Sesión</a></li>
+            </ul>
+        </aside>
+
+        <section class="perfil-content">
+            
+            <div id="tab-dashboard" class="tab-content active">
+                <div class="carta mb-2">
+                    <h2>¿Qué necesitas hoy?</h2>
+                    <p class="mb-1-5">Accede rápidamente a nuestros servicios principales.</p>
+                    <div class="flex-row">
+                        <button class="btn btn-orange btn-flex" onclick="window.location.href='asistencia.html'">📍 Solicitar Asistencia</button>
+                        <button class="btn btn-dark btn-flex" onclick="window.location.href='comunidad.html'">💬 Ir a la Comunidad</button>
+                        <button class="btn btn-primary btn-flex" onclick="window.location.href='tienda.html'">🛒 Ir a la Tienda</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-vehiculos" class="tab-content">
+                <div class="carta">
+                    <div class="flex-between mb-1-5">
+                        <h2 class="m-0">Mis Vehículos Registrados</h2>
+                        <button id="btn-abrir-vehiculo" class="btn btn-orange btn-auto">+ Agregar Vehículo</button>
+                    </div>
+                    <div class="grid-cards">
+                        <div class="carta carta-bg">
+                            <h3>Chevrolet Spark GT</h3>
+                            <p><strong>Placa:</strong> XYZ-123</p>
+                            <p><strong>Año:</strong> 2018</p>
+                            <button class="btn btn-dark btn-small mt-1">Editar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-historial" class="tab-content">
+                <div class="carta">
+                    <h2 class="mb-1-5">Historial de Servicios</h2>
+                    <div class="carta carta-bg mb-1 flex-between">
+                        <div>
+                            <h3 class="m-0 text-primary">Cambio de Llanta y Grúa</h3>
+                            <p class="text-small text-muted m-0">Hace 2 días • Placa XYZ-123</p>
+                        </div>
+                        <p class="font-bold text-orange m-0">$85.000 COP</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <div id="modal-agregar-vehiculo" class="modal-overlay hidden">
+        <div class="form-container" style="max-width: 500px; position: relative;">
+            <button class="close-button close-modal-gen" style="color: var(--text-dark); font-weight: bold;">✕ Cerrar</button>
+            <h2 class="text-primary mb-1 mt-1">Agregar Vehículo</h2>
+            <form id="form-vehiculo">
+                <label>Marca y Modelo</label>
+                <input type="text" class="input-field" placeholder="Ej. Renault Sandero" required>
+                <div class="form-grid">
+                    <div><label>Placa</label><input type="text" class="input-field" required></div>
+                    <div><label>Año</label><input type="number" class="input-field" required></div>
+                </div>
+                <button type="submit" class="btn btn-orange mt-1">Guardar Vehículo</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

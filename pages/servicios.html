@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Servicios - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="page-background">
+    <header>
+        <nav>
+            <div class="nav-izquierda">
+                <a href="../index.html" class="logo"><img src="../assets/Img/Logo.png" alt="Logo RutaFix"></a>
+                <ul id="nav-menu">
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="#" class="login-trigger">Asistencia 24/7</a></li>
+                    <li><a href="#" class="login-trigger">Comunidad</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-derecha">
+                <button id="open-login-btn" class="icon-button"><img src="../assets/Img/user.png" alt="Iniciar Sesión"></button>
+                <button id="hamburger-btn" class="icon-button mobile-only"><img src="../assets/Img/menu.png" alt="Menú"></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <section class="presentacion presentacion-center">
+            <h1>Catálogo de Servicios</h1>
+            <p>Soluciones rápidas y confiables para cualquier situación en carretera.</p>
+        </section>
+
+        <section class="servicios">
+            <div class="contenedor-cartas mt-1">
+                <div class="carta">
+                    <h3>Servicio de Grúas</h3>
+                    <p class="mb-1">Asistencia de grúa 24/7 para remolque, rescate y transporte de vehículos en cualquier situación de emergencia.</p>
+                    <button class="btn btn-dark login-trigger">Ver Grúas</button>
+                </div>
+                <div class="carta">
+                    <h3>Mecánicos Certificados</h3>
+                    <p class="mb-1">Red de mecánicos especializados disponibles para reparaciones, mantenimiento y diagnóstico vehicular.</p>
+                    <button class="btn btn-dark login-trigger">Encontrar Mecánico</button>
+                </div>
+                <div class="carta">
+                    <h3>Blog y Consejos</h3>
+                    <p class="mb-1">Artículos informativos, consejos de mantenimiento y las últimas noticias del mundo automotriz.</p>
+                    <button class="btn btn-dark login-trigger">Leer Blog</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Número: 3225892184</li>
+                    <li>RutaFixcontacto@rutafix.com</li>
+                    <li>Av Carrera 68 No. 68 B – 45 Bogotá, Colombia</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="#" class="login-trigger">Grúas</a></li>
+                    <li><a href="#" class="login-trigger">Mecánicos</a></li>
+                    <li><a href="#" class="login-trigger">Blog</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Síguenos</h3>
+                <p>Facebook Twitter Instagram</p>
+                <h3 class="mt-1">Horarios de atención:</h3>
+                <p>Lunes a Viernes: 7:00 AM – 10:00 PM</p>
+                <p>Sábados y Domingos: 8:00 AM – 8:00 PM</p>
+            </div>
+        </div>
+        <div class="copyright"><p>© 2024 RutaFix. Todos los derechos reservados.</p></div>
+    </footer>
+
+    <div id="login-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="close-modal-btn" class="close-button">← Volver</button>
+            <div class="form-container">
+                <img src="../assets/Img/Logo.png" alt="Logo RutaFix" class="form-logo">
+                <h2>Iniciar Sesión</h2>
+                <p>Accede a tu cuenta para gestionar tus servicios</p>
+                <form id="formulario-login-servicios">
+                    <label for="email-servicios">Email</label>
+                    <input type="email" id="email-servicios" class="input-field" placeholder="tu@email.com" required>
+                    <label for="password-servicios">Contraseña</label>
+                    <input type="password" id="password-servicios" class="input-field" placeholder="Tu contraseña" required>
+                    <div class="form-options">
+                        <label><input type="checkbox"> Recordarme</label>
+                        <a href="recuperar.html">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    <button type="submit" class="btn btn-dark">Iniciar Sesión</button>
+                </form>
+                <p class="form-footer-link">¿No tienes una cuenta? <a href="../registro.html">Regístrate aquí</a></p>
+            </div>
+            <div class="benefits-container">
+                <h3>Beneficios de tener una cuenta</h3>
+                <ul>
+                    <li>Solicita servicios más rápido</li>
+                    <li>Historial de servicios utilizados</li>
+                    <li>Descuentos exclusivos para miembros</li>
+                    <li>Soporte prioritario 24/7</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistencia - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="margin: 0; padding: 0; overflow: hidden; background-color: #EAECEE;">
+    <header style="position: relative; z-index: 100;">
+        <nav>
+            <div class="nav-izquierda">
+                <a href="../index.html" class="logo"><img src="../assets/Img/Logo.png" alt="Logo RutaFix"></a>
+                <ul id="nav-menu">
+                    <li><a href="tienda.html">Tienda Virtual</a></li>
+                    <li><a href="asistencia.html" class="text-orange font-bold">Asistencia 24/7</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-derecha">
+                <button class="icon-button" onclick="window.location.href='perfil.html'"><img src="../assets/Img/user.png" alt="Mi Perfil"></button>
+            </div>
+        </nav>
+    </header>
+
+    <main style="position: relative; width: 100vw; height: calc(100vh - 80px);">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127250.31557088924!2d-74.16858175518292!3d4.648283716949013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bfd2da6cb29%3A0x239d635520a33914!2zQm9nb3TDoQ!5e0!3m2!1ses!2sco!4v1700000000000!5m2!1ses!2sco" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; z-index: 1;" allowfullscreen="" loading="lazy"></iframe>
+        
+        <div style="position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); z-index: 10; width: 90%; max-width: 500px; background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); text-align: center;">
+            <h2 class="text-primary m-0">¿Dónde necesitas ayuda?</h2>
+            <div class="mb-1-5" style="text-align: left; margin-top: 1rem;">
+                <label class="font-bold">📍 Ubicación detectada:</label>
+                <input type="text" class="input-field m-0" value="Av Carrera 68 No. 68 B – 45, Bogotá">
+            </div>
+            <div class="flex-center" style="gap: 1rem; flex-wrap: wrap;">
+                <button id="btn-solicitar-grua" class="btn btn-orange btn-flex">🚜 Solicitar Grúa</button>
+                <button id="btn-solicitar-mecanico" class="btn btn-dark btn-flex">🔧 Solicitar Mecánico</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="modal-buscando" class="modal-overlay hidden">
+        <div class="form-container" style="max-width: 400px; background: rgba(255,255,255,0.95);">
+            <div class="loader-spinner"></div>
+            <h2 class="text-primary mb-1">Buscando...</h2>
+            <p>Conectando con proveedores de asistencia cercanos.</p>
+        </div>
+    </div>
+
+    <div id="modal-encontrado" class="modal-overlay hidden">
+        <div class="form-container" style="max-width: 400px; position: relative;">
+            <button class="close-button close-modal-gen" style="color: var(--text-dark); font-weight: bold;">✕</button>
+            <h2 class="text-orange mb-1 mt-1">¡Ayuda en camino! ✅</h2>
+            <img src="../assets/Img/user.png" alt="Mecánico" style="width: 80px; margin: 0 auto 1rem;">
+            <h3 class="m-0">Carlos Ramírez</h3>
+            <p class="text-small text-muted mb-1">Grúa Planchón • Placa WXY-987</p>
+            <button class="btn btn-dark" onclick="window.location.href='perfil.html'">Entendido, ir al inicio</button>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

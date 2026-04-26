@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Cuenta - RutaFix</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="form-page-background">
+    <div class="form-page-container">
+        <div class="form-container">
+             <a href="index.html" class="form-back-link">← Volver al Inicio</a>
+             <img src="assets/Img/Logo.png" alt="Logo RutaFix" class="form-logo">
+             <h2>Crear Cuenta</h2>
+             <form>
+                <div class="form-grid">
+                    <div><label>Nombre *</label><input type="text" class="input-field" placeholder="Tu nombre"></div>
+                    <div><label>Apellido *</label><input type="text" class="input-field" placeholder="Tu apellido"></div>
+                    <div><label>Email *</label><input type="email" class="input-field" placeholder="tu@email.com"></div>
+                    <div><label>Teléfono *</label><input type="tel" class="input-field" placeholder="Tu teléfono"></div>
+                </div>
+                <label>Tipo de usuario</label>
+                <select class="input-field">
+                    <option value="conductor">Conductor</option>
+                    <option value="mecanico">Mecánico</option>
+                </select>
+                <div class="form-grid">
+                    <div>
+                        <label>Contraseña *</label>
+                        <div class="password-container">
+                            <input type="password" class="input-field" placeholder="Mínimo 8 caracteres">
+                            <button type="button" class="toggle-password">👁️</button>
+                        </div>
+                    </div>
+                    <div>
+                        <label>Confirmar *</label>
+                        <div class="password-container">
+                            <input type="password" class="input-field" placeholder="Repite tu contraseña">
+                            <button type="button" class="toggle-password">👁️</button>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-dark" onclick="event.preventDefault(); window.mostrarToast('¡Cuenta creada con éxito!'); setTimeout(()=>window.location.href='index.html', 2000);">Crear Cuenta</button>
+             </form>
+        </div>
+    </div>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Contraseña - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="form-page-background">
+    <div class="form-page-container form-page-container-sm">
+        <div class="form-container">
+             <img src="../assets/Img/Logo.png" alt="Logo RutaFix" class="form-logo">
+             <h2>Crea tu nueva contraseña</h2>
+             <p>Ingresa una contraseña segura que no hayas utilizado antes.</p>
+             
+             <form onsubmit="event.preventDefault(); alert('¡Contraseña actualizada con éxito! Ahora puedes iniciar sesión.'); window.location.href='../index.html';">
+                
+                <div class="mb-1">
+                    <label for="nueva-password" class="font-bold">Nueva Contraseña *</label>
+                    <input type="password" id="nueva-password" class="input-field m-0" placeholder="Mínimo 8 caracteres" required minlength="8">
+                </div>
+                
+                <div class="mb-1-5">
+                    <label for="confirmar-password" class="font-bold">Confirmar Contraseña *</label>
+                    <input type="password" id="confirmar-password" class="input-field m-0" placeholder="Repite tu nueva contraseña" required minlength="8">
+                </div>
+                
+                <button type="submit" class="btn btn-dark">Actualizar Contraseña</button>
+             </form>
+             
+        </div>
+    </div>
+</body>
+</html>

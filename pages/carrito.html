@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="page-background">
+
+    <header>
+        <nav>
+            <div class="nav-izquierda">
+                <a href="../index.html" class="logo"><img src="../assets/Img/Logo.png" alt="Logo RutaFix"></a>
+                <ul id="nav-menu">
+                    <li><a href="tienda.html" class="text-orange font-bold">Tienda Virtual</a></li>
+                    <li><a href="asistencia.html">Asistencia 24/7</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-derecha">
+                <button class="icon-button" onclick="window.location.href='perfil.html'" title="Ir a mi perfil"><img src="../assets/Img/user.png" alt="Mi Perfil"></button>
+                <button id="hamburger-btn" class="icon-button mobile-only"><img src="../assets/Img/menu.png" alt="Menú"></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <h1 class="text-center text-primary mt-1 mb-2">Tu Carrito de Compras</h1>
+        <div class="perfil-container">
+            <section class="perfil-content">
+                <div class="carta mb-1 flex-between">
+                    <div>
+                        <h3 class="m-0">Batería Mac 42 DHP</h3>
+                        <p class="text-small text-muted mb-1">Cantidad: 1</p>
+                        <button class="btn btn-dark btn-small">Eliminar</button>
+                    </div>
+                    <p class="price-tag m-0">$320.000 COP</p>
+                </div>
+                <div class="carta mb-1 flex-between">
+                    <div>
+                        <h3 class="m-0">Aceite Motor 10W-40</h3>
+                        <p class="text-small text-muted mb-1">Cantidad: 2</p>
+                        <button class="btn btn-dark btn-small">Eliminar</button>
+                    </div>
+                    <p class="price-tag m-0">$220.000 COP</p>
+                </div>
+            </section>
+            <aside class="perfil-sidebar carta">
+                <h2 class="mb-1-5 text-center">Resumen</h2>
+                <div class="flex-between mb-0-5"><p>Subtotal:</p><p class="font-bold">$540.000</p></div>
+                <div class="flex-between mb-1"><p>Envío:</p><p class="font-bold">$15.000</p></div>
+                <hr class="mb-1">
+                <div class="flex-between mb-1-5"><h3 class="m-0">Total:</h3><h3 class="text-orange m-0">$555.000 COP</h3></div>
+                <button class="btn btn-orange mb-1" onclick="window.location.href='checkout.html'">Proceder al Pago</button>
+                <button class="btn btn-dark" onclick="window.location.href='tienda.html'">Seguir Comprando</button>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Número: 3225892184</li>
+                    <li>RutaFixcontacto@rutafix.com</li>
+                    <li>Av Carrera 68 No. 68 B – 45 Bogotá, Colombia</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="tienda.html">Tienda Virtual</a></li>
+                    <li><a href="asistencia.html">Grúas y Asistencia</a></li>
+                    <li><a href="comunidad.html">Foro / Blog</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Síguenos</h3>
+                <p>Facebook Twitter Instagram</p>
+                <h3 class="mt-1">Horarios de atención:</h3>
+                <p>Lunes a Viernes: 7:00 AM – 10:00 PM</p>
+                <p>Sábados y Domingos: 8:00 AM – 8:00 PM</p>
+            </div>
+        </div>
+        <div class="copyright"><p>© 2024 RutaFix. Todos los derechos reservados.</p></div>
+    </footer>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

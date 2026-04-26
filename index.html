@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RutaFix - Tu Solución en Carretera</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-izquierda">
+                <a href="index.html" class="logo"><img src="assets/Img/Logo.png" alt="Logo RutaFix"></a>
+                <ul id="nav-menu">
+                    <li><a href="pages/servicios.html">Servicios</a></li>
+                    <li><a href="#" class="login-trigger">Asistencia 24/7</a></li>
+                    <li><a href="#" class="login-trigger">Comunidad</a></li>
+                    <li><a href="pages/contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-derecha">
+                <button id="open-login-btn" class="icon-button"><img src="assets/Img/user.png" alt="Iniciar Sesión"></button>
+                <button id="hamburger-btn" class="icon-button mobile-only"><img src="assets/Img/menu.png" alt="Menú"></button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="presentacion">
+            <div class="presentacion-contenedor">
+                <div>
+                    <h1>Tu solución integral en carretera</h1>
+                    <p class="mb-2">Conectamos conductores con servicios de emergencia y mantenimiento las 24 horas del día, los 7 días de la semana.</p>
+                    <button class="btn btn-orange btn-auto" onclick="window.location.href='pages/servicios.html'">Explorar Servicios</button>
+                </div>
+                <div>
+                    <img src="assets/Img/Coche carretera.jfif" alt="Coche clásico en una carretera verde">
+                </div>
+            </div>
+        </section>
+        <section class="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="contenedor-cartas">
+                <div class="carta">
+                    <h3>Servicio de Grúas</h3>
+                    <p class="mb-1">Asistencia de grúa 24/7 para remolque, rescate y transporte.</p>
+                    <button class="btn btn-dark login-trigger">Ver Grúas</button>
+                </div>
+                <div class="carta">
+                    <h3>Mecánicos Certificados</h3>
+                    <p class="mb-1">Red de mecánicos especializados disponibles para reparaciones.</p>
+                    <button class="btn btn-dark login-trigger">Encontrar Mecánico</button>
+                </div>
+                <div class="carta">
+                    <h3>Blog y Consejos</h3>
+                    <p class="mb-1">Artículos informativos, consejos de mantenimiento.</p>
+                    <button class="btn btn-dark login-trigger">Leer Blog</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Número: 3225892184</li>
+                    <li>RutaFixcontacto@rutafix.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright"><p>© 2024 RutaFix. Todos los derechos reservados.</p></div>
+    </footer>
+
+    <div id="login-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="close-modal-btn" class="close-button">← Volver</button>
+            <div class="form-container">
+                <img src="assets/Img/Logo.png" alt="Logo RutaFix" class="form-logo">
+                <h2>Iniciar Sesión</h2>
+                <form id="formulario-login">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="input-field" placeholder="tu@email.com" required>
+                    
+                    <label for="password">Contraseña</label>
+                    <div class="password-container">
+                        <input type="password" id="password" class="input-field" placeholder="Tu contraseña" required>
+                        <button type="button" class="toggle-password">👁️</button>
+                    </div>
+
+                    <div class="form-options">
+                        <label><input type="checkbox"> Recordarme</label>
+                        <a href="pages/recuperar.html">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    <button type="submit" class="btn btn-dark">Iniciar Sesión</button>
+                </form>
+                <p class="form-footer-link">¿No tienes una cuenta? <a href="registro.html">Regístrate aquí</a></p>
+            </div>
+            <div class="benefits-container">
+                <h3>Beneficios de tener una cuenta</h3>
+                <ul><li>Solicita servicios más rápido</li><li>Historial de servicios utilizados</li></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad y Foro - RutaFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="page-background">
+    <header>
+        <nav>
+            <div class="nav-izquierda">
+                <a href="../index.html" class="logo"><img src="../assets/Img/Logo.png" alt="Logo RutaFix"></a>
+                <ul id="nav-menu">
+                    <li><a href="tienda.html">Tienda Virtual</a></li>
+                    <li><a href="asistencia.html">Asistencia 24/7</a></li>
+                    <li><a href="comunidad.html" class="text-orange font-bold">Comunidad</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav-derecha">
+                <button class="icon-button" onclick="window.location.href='perfil.html'"><img src="../assets/Img/user.png" alt="Mi Perfil"></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container main-container-sm">
+        <div class="flex-between mb-2">
+            <h2 class="m-0">Foro de Conductores RutaFix</h2>
+            <button id="btn-abrir-tema" class="btn btn-orange btn-auto">+ Nuevo Tema</button>
+        </div>
+
+        <div class="carta mb-1">
+            <h3 class="text-primary m-0">Recomendación de llantas</h3>
+            <p>Hola comunidad, voy a viajar...</p>
+        </div>
+    </main>
+
+    <div id="modal-nuevo-tema" class="modal-overlay hidden">
+        <div class="form-container" style="max-width: 600px; position: relative;">
+            <button class="close-button close-modal-gen" style="color: var(--text-dark); font-weight: bold;">✕ Cerrar</button>
+            <h2 class="text-primary mb-1 mt-1">Crear Nuevo Tema</h2>
+            <form id="form-tema">
+                <label>Título del tema</label>
+                <input type="text" class="input-field" required>
+                <label>Contenido</label>
+                <textarea class="input-field" rows="5" required></textarea>
+                <button type="submit" class="btn btn-dark">Publicar Tema</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
